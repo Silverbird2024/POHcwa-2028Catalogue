@@ -36,7 +36,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline9 {position:absolute;left:191px;top:484px;width:151px;height:24px;margin:0;color:red;font-size:11pt}
 #Headline10 {position:absolute;left:192px;top:507px;width:167px;height:30px;margin:0;color:red;font-size:11pt;text-align:center}
 #Headline11 {position:absolute;left:46px;top:536px;width:112px;height:30px;margin:0;color:white;font-size:8pt}
+#Headline1 {position:absolute;left:22px;top:13px;width:328px;height:89px;margin:0;color:white}
 #SVGicon114 {position:absolute;left:310px;top:20px;width:29px;height:30px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon114:hover {fill:lime}
-#Headline1 {position:absolute;left:22px;top:13px;width:328px;height:89px;margin:0;color:white}
 #DialogContainer1 {margin-left:auto;margin-right:auto;width:375px;height:667px;}
