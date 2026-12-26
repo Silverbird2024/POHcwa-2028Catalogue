@@ -12,10 +12,13 @@ NeoApp.controller("Landing_Ctrl", function($scope,$rootScope,$route,$timeout,$fi
 $App.NAB.PageNumber = 1;
 $App.NAB.PageID = "Landing";
 $scope.PushButton4_click = function() {$scope.GotoPage( "HomeMC" );};
+$scope.SVGicon125_click = function() {window.document.location.reload();
+$scope.GotoPage( "landinghomesandbox" );};
 });
 NeoApp.controller("HomeMC_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
 $App.NAB.PageNumber = 2;
 $App.NAB.PageID = "HomeMC";
+$scope.SVGicon114_click = function() {$scope.GotoPage( "Landing" );};
 });
 NeoApp.controller("NewDialog_Ctrl", function($scope,$rootScope,$modalInstance,$filter,$window) {
  $scope.CloseDialog = function() {
