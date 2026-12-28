@@ -10,8 +10,28 @@ neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmt
 
 neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwa003","a",4,null);
 };
-$scope.HomeMC01_pageenter = function() {$App.mcv001x001 = localStorage.getItem("mcv001x001");
-$App.mcv001x001a = localStorage.getItem("mcv001x001a");};
+$scope.HomeMC01_pageenter = function() {neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwamc001","a",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001a","b",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001b","c",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001c","g",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001o","d",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001e","e",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001f","f",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001h","h",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001i","i",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001j","j",101,null);
+
+neoGSheetsLoadCell("https://docs.google.com/spreadsheets/d/1R8XSy6vvLlKHJjTGbxmtkmAI0gIYyj5Wj-Rg-BQMZ5U/edit=0#gid=0","cwac001k","k",101,null);
+};
 $scope.HomeMC02_pageenter = function() {$App.mcv002x001 = localStorage.getItem("mcv002x001");
 $App.mcv002x001a = localStorage.getItem("mcv002x001a");};
 $scope.HomeMC03_pageenter = function() {$App.mcv002x001 = localStorage.getItem("mcv002x001");
@@ -121,8 +141,6 @@ $App.NAB.PageID = "HomeMC01";
 $scope.SVGicon1_click = function() {$scope.GotoPage( "Landing" );};
 $scope.Pager2_prevclick = function() {$scope.GotoPrevPage();};
 $scope.Pager2_nextclick = function() {$scope.GotoNextPage();};
-$scope.TextArea1_change = function() {localStorage.setItem("mcv001x001",$App.mcv001x001);};
-$scope.TextArea2_change = function() {localStorage.setItem("mcv001x001a",$App.mcv001x001a);};
 $scope.Pager5_prevclick = function() {$scope.GotoPrevPage();};
 $scope.Pager5_nextclick = function() {$scope.GotoNextPage();};
 });
